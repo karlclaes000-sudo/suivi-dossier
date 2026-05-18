@@ -84,7 +84,7 @@ function AdminDashboard({ onLogout }) {
     <div className="admin-dashboard">
       <header className="admin-header">
         <h1>Administration - Gestion des Dossiers</h1>
-        <button onClick={onLogout} className="logout-btn">Deconnexion</button>
+        <button onClick={onLogout} className="logout-btn">Déconnexion</button>
       </header>
 
       <div className="admin-content">

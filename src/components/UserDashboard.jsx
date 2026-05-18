@@ -43,7 +43,7 @@ function UserDashboard({ user, onLogout }) {
       <div className="error-container">
         <h2>Aucun dossier trouve</h2>
         <p>Veuillez contacter l'administrateur</p>
-        <button onClick={onLogout} className="logout-btn">Deconnexion</button>
+        <button onClick={onLogout} className="logout-btn">Déconnexion</button>
       </div>
     )
   }
@@ -55,7 +55,7 @@ function UserDashboard({ user, onLogout }) {
           <h1>Suivi de Dossier</h1>
           <p className="dossier-info">Dossier: {dossier.numeroDossier || dossier.id} - {dossier.nomComplet}</p>
         </div>
-        <button onClick={onLogout} className="logout-btn">Deconnexion</button>
+        <button onClick={onLogout} className="logout-btn">Déconnexion</button>
       </header>
 
       <div className="dashboard-content">
@@ -70,7 +70,7 @@ function UserDashboard({ user, onLogout }) {
           </div>
 
           <div className="financial-section">
-            <h2>Situation financiere</h2>
+            <h2>Situation financière</h2>
             <div className="financial-grid">
               <div className="financial-card">
                 <span className="financial-label">Montant total</span>
@@ -114,7 +114,7 @@ function UserDashboard({ user, onLogout }) {
         </div>
 
         <div className="steps-section">
-          <h2>Procedures</h2>
+          <h2>Procédures</h2>
           <div className="steps-timeline">
             {dossier.historiqueEtapes?.map((etape, index) => (
               <div 

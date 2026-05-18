@@ -659,3 +659,206 @@
     background-color: #dc3545;
     color: white;
   } 
+
+  /* Styles supplémentaires pour l'admin */
+
+/* En-tête */
+.admin-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e8ecf0;
+  padding: 20px 32px;
+}
+
+.admin-header h1 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #1a2634;
+  letter-spacing: -0.2px;
+}
+
+/* Cartes statistiques */
+.stat-card {
+  background-color: #ffffff;
+  border: 1px solid #e8ecf0;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 600;
+  color: #2c5f8a;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #6b7a8a;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 6px;
+}
+
+/* Boutons */
+.btn-primary {
+  background-color: #2c5f8a;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #1e4668;
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  border: 1px solid #dce2e8;
+  border-radius: 4px;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #6b7a8a;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #f5f7fa;
+  border-color: #c0cbd8;
+}
+
+/* Tableau */
+.dossiers-table th {
+  background-color: #f8f9fb;
+  font-size: 12px;
+  font-weight: 500;
+  color: #6b7a8a;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #e8ecf0;
+}
+
+.dossiers-table td {
+  font-size: 13px;
+  color: #1a2634;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.dossiers-table tr:hover td {
+  background-color: #f8f9fb;
+}
+
+/* Badge statut carte */
+.carte-status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.carte-status-badge.status-active {
+  background-color: #e6f4ea;
+  color: #2c7a4d;
+}
+
+.carte-status-badge.status-inactive {
+  background-color: #fef6e0;
+  color: #b86b1f;
+}
+
+.carte-status-badge.status-bloquee {
+  background-color: #fef2f0;
+  color: #c73a2b;
+}
+
+/* Mini progress */
+.mini-progress {
+  width: 100px;
+  height: 4px;
+  background-color: #e8ecf0;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.mini-progress-bar {
+  height: 100%;
+  background-color: #2c5f8a;
+  border-radius: 2px;
+}
+
+.mini-progress span {
+  display: none;
+}
+
+/* Modal */
+.modal-overlay {
+  background-color: rgba(26, 38, 52, 0.6);
+  backdrop-filter: blur(2px);
+}
+
+.modal-content {
+  border-radius: 8px;
+  border: none;
+  box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.15);
+}
+
+.modal-content h2 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #1a2634;
+}
+
+.form-section {
+  border: 1px solid #e8ecf0;
+  border-radius: 8px;
+}
+
+.form-section h3 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #2c5f8a;
+  border-bottom: 1px solid #e8ecf0;
+  padding-bottom: 10px;
+}
+
+.form-group label {
+  font-size: 11px;
+  color: #6b7a8a;
+}
+
+.form-group input,
+.form-group select {
+  border: 1px solid #dce2e8;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #2c5f8a;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(44, 95, 138, 0.1);
+}
+
+.save-btn {
+  background-color: #2c7a4d;
+}
+
+.save-btn:hover {
+  background-color: #1e5f3a;
+}
+
+.cancel-btn {
+  background-color: #ffffff;
+  border: 1px solid #dce2e8;
+  color: #6b7a8a;
+}
+
+.cancel-btn:hover {
+  background-color: #f5f7fa;
+}

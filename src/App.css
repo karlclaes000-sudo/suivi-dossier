@@ -9,6 +9,8 @@ body {
   background-color: #f5f7fa;
   color: #1a2634;
   line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 button {
@@ -22,31 +24,7 @@ input, select, textarea {
 }
 
 .app {
-  position: relative;
   min-height: 100vh;
-}
-
-.admin-link {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  z-index: 100;
-}
-
-.admin-access-btn {
-  padding: 8px 16px;
-  background-color: #f0f2f5;
-  color: #6b7a8a;
-  border: 1px solid #dce2e8;
-  border-radius: 4px;
-  font-size: 12px;
-  font-weight: 500;
-  opacity: 0.7;
-}
-
-.admin-access-btn:hover {
-  opacity: 1;
-  background-color: #e8ecf0;
 }
 
 .loading-screen {
@@ -59,21 +37,34 @@ input, select, textarea {
   background-color: #f5f7fa;
 }
 
-/* Scrollbar personnalisée */
+/* Scrollbar personnalisée - Style professionnel */
 ::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+  width: 6px;
+  height: 6px;
 }
 
 ::-webkit-scrollbar-track {
   background: #e8ecf0;
+  border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb {
   background: #c0cbd8;
-  border-radius: 4px;
+  border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
   background: #8a9bb0;
+}
+
+/* Focus visible pour accessibilité */
+:focus-visible {
+  outline: 2px solid #2c5f8a;
+  outline-offset: 2px;
+}
+
+/* Sélection de texte */
+::selection {
+  background-color: #2c5f8a;
+  color: white;
 }
