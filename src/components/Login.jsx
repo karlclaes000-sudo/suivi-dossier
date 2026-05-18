@@ -28,14 +28,17 @@ function Login({ onAdminClick }) {
   return (
     <div className="login-container">
       <div className="login-card">
-        <h1>Acces Utilisateur</h1>
+        <h1>Espace Client</h1>
+        <p className="login-subtitle">Suivi de dossier - Gestion de patrimoine</p>
+        
         <form onSubmit={handleSubmit}>
           <div className="input-group">
-            <label>Email</label>
+            <label>Identifiant</label>
             <input
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
+              placeholder="votre@email.com"
               required
             />
           </div>
@@ -45,21 +48,31 @@ function Login({ onAdminClick }) {
               type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
+              placeholder="••••••••"
               required
             />
           </div>
           {error && <div className="error-message">{error}</div>}
           <button type="submit" className="login-btn" disabled={loading}>
-            {loading ? <LoadingSpinner size="small" /> : 'Se connecter'}
+            {loading ? <LoadingSpinner size="small" /> : 'Acceder à mon espace'}
           </button>
         </form>
+
+        <div className="separator">
+          <span>Accès professionnel</span>
+        </div>
+
         <button onClick={onAdminClick} className="admin-link-btn">
           Administration
         </button>
-        {/* <div className="demo-info">
-          <p>Comptes de demonstration:</p>
-          <p>Email: user@test.com / Mot de passe: user123</p>
-        </div> */}
+
+        <div className="security-badge">
+          <span>🔒 Connexion sécurisée</span>
+          <span>•</span>
+          <span>Données confidentielles</span>
+          <span>•</span>
+          <span>SSL 256 bits</span>
+        </div>
       </div>
     </div>
   )

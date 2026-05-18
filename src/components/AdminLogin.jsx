@@ -17,27 +17,25 @@ function AdminLogin({ onBack, onLoginSuccess }) {
     
     try {
       const userCredential = await signInWithEmailAndPassword(auth, email, password)
-      // Verifier si l'email est celui de l'admin
       if (email === 'admin@admin.com') {
         localStorage.setItem('isAdmin', 'true')
-        // Appeler le callback de succès avant de recharger
         if (onLoginSuccess) {
           onLoginSuccess()
         }
       } else {
-        setError('Acces administrateur non autorise')
+        setError('Accès administrateur non autorisé')
         await auth.signOut()
         return
       }
     } catch (err) {
       if (err.code === 'auth/user-not-found') {
-        setError('Aucun compte admin trouve')
+        setError('Aucun compte administrateur trouvé')
       } else if (err.code === 'auth/wrong-password') {
         setError('Mot de passe incorrect')
       } else if (err.code === 'auth/invalid-email') {
         setError('Email invalide')
       } else {
-        setError('Erreur de connexion: ' + err.message)
+        setError('Erreur de connexion')
       }
     } finally {
       setLoading(false)
@@ -47,15 +45,17 @@ function AdminLogin({ onBack, onLoginSuccess }) {
   return (
     <div className="admin-login-container">
       <div className="admin-login-card">
-        <h1>Acces Administrateur</h1>
+        <h1>Portail Administrateur</h1>
+        <p className="admin-subtitle">Gestion des dossiers clients</p>
+        
         <form onSubmit={handleSubmit}>
           <div className="input-group">
-            <label>Email Administrateur</label>
+            <label>Identifiant administrateur</label>
             <input
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="admin@admin.com"
+              placeholder="admin@cabinet.com"
               required
             />
           </div>
@@ -71,16 +71,18 @@ function AdminLogin({ onBack, onLoginSuccess }) {
           </div>
           {error && <div className="error-message">{error}</div>}
           <button type="submit" className="login-btn" disabled={loading}>
-            {loading ? <LoadingSpinner size="small" /> : 'Accéder'}
+            {loading ? <LoadingSpinner size="small" /> : 'Accéder au portail'}
           </button>
         </form>
+
         <button onClick={onBack} className="back-btn">
-          Retour utilisateur
+          ← Retour à l'espace client
         </button>
-        {/* <div className="demo-info">
-          <p>Admin de demonstration:</p>
-          <p>Email: admin@admin.com / Mot de passe: admin123</p>
-        </div> */}
+
+        <div className="security-notice">
+          <p>Accès réservé au personnel autorisé</p>
+          <p>Conformité RGPD - Données confidentielles</p>
+        </div>
       </div>
     </div>
   )
