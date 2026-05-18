@@ -1,0 +1,41 @@
+.admin-login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #2d3748;
+    padding: 20px;
+  }
+  
+  .admin-login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+  }
+  
+  .admin-login-card h1 {
+    text-align: center;
+    margin-bottom: 32px;
+    color: #1a1a2e;
+    font-size: 28px;
+    font-weight: 700;
+  }
+  
+  .back-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 12px;
+  }
+  
+  .back-btn:hover {
+    background-color: #5a6268;
+  }
