@@ -74,15 +74,15 @@ function UserDashboard({ user, onLogout }) {
             <div className="financial-grid">
               <div className="financial-card">
                 <span className="financial-label">Montant total</span>
-                <span className="financial-value">{dossier.fraisTotal?.toLocaleString()} EUR</span>
+                <span className="financial-value">{dossier.fraisTotal?.toLocaleString(2)} EUR</span>
               </div>
               <div className="financial-card">
                 <span className="financial-label">Frais payés</span>
-                <span className="financial-value positive">{dossier.fraisPayes?.toLocaleString()} EUR</span>
+                <span className="financial-value positive">{dossier.fraisPayes?.toLocaleString(2)} EUR</span>
               </div>
               <div className="financial-card">
                 <span className="financial-label">Frais restants</span>
-                <span className="financial-value negative">{dossier.fraisRestants?.toLocaleString()} EUR</span>
+                <span className="financial-value negative">{dossier.fraisRestants?.toLocaleString(2)} EUR</span>
               </div>
             </div>
           </div>
